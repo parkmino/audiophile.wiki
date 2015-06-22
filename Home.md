@@ -1,10 +1,8 @@
 Welcome to the audiophile wiki!
 
-It is my audiophile logs and refer to this as you want.
+This is my audiophile logs and refer to it as you want.
 
-------------------
-   Korean (한글)
-------------------
+* Korean (한글)
 
 반갑습니다!
 
